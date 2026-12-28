@@ -1,0 +1,10 @@
+# Literature and verification · 28 December 2026 UTC
+
+Source links on [page 23](proof.pdf). Checked Feng et al. Eq. (2), Lee's independent extraction and split-spectrum assumptions, Yedida and Padmanabhan's coupled and area-decoupled architecture, Strandberg on luminescent coupling, and Maragliano et al. on concentrators. Searched arXiv and Crossref (some requests rate limited), Physics Commons catalogs, results and thread index, local records and GitHub proposals. No statement or resolution of this exact two-budget crossover found. The search is not exhaustive.
+
+1. Derived the two endpoint orders from the shifted occupation law. In particular the high-energy mass density is exponentially small, so truncating that end at a fixed energy is unsuitable. The low cutoff is a free design variable; the construction leaves a nonzero unused interval there.
+2. Rechecked the lower bound with inefficient voltage choices: wide cells carrying little current cost a fixed share of their ideal output. Sort current values, not locations, and use the worst placement of the remaining mass. For consecutive strings at most one can count on both sides.
+3. Checked that the constructive count stays below budget uniformly in the number of currents, using one central string to close the remaining spectral interval exactly. The crossover lower bound uses near equality in a cubic sum on compact interior intervals, not just matching exponents.
+4. Ran the generator and python verify.py samples.json. All six designs passed real-ball checks with exact rational input and common current brackets, including the infinite upper edge. Initial exploratory quadrature too close to the emission singularity gave a subdivision warning; the final generator approaches the upper bracket gradually. Direct quadrature in python audit.py confirmed all endpoint signs, minimum floating margin about 4.64e-10. Five false designs were rejected.
+
+Use the [guide](README.md) for commands. The development records include preliminary code before cleanup and the revised bracket approach. Only the final ball checker certifies the reported finite examples.
