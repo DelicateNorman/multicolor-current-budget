@@ -1,0 +1,21 @@
+PASS 16 1 [0.8124699 +/- 7.03e-8]
+PASS 16 2 [0.8093555 +/- 4.90e-8]
+PASS 48 1 [0.8481362 +/- 4.14e-8]
+PASS 48 2 [0.8511779 +/- 8.05e-8]
+PASS 96 1 [0.8560899 +/- 5.43e-8]
+PASS 96 2 [0.8587370 +/- 5.52e-8]
+minimum floating margin 4.638304913762159e-10
+five negative controls rejected
+b/a [1.71099269129481972324029954514741794854842 +/- 8.31e-42] [1.71102269159482272327029984515041797854872 +/- 8.31e-42]
+Terminal controls rejected 9
+Centered Gaussian quadrature + asymptotic tail 1.71100269129
+Comparison model max log objective error 8.881784197001252e-16
+K=1 E0=30 physical scaled loss=17.20600702 local limit=16.00426773
+K=1 E0=300 physical scaled loss=16.12460836 local limit=16.00426773
+K=1 E0=3000 physical scaled loss=16.01630116 local limit=16.00426773
+K=4 E0=30 physical scaled loss=29.87061073 local limit=22.21629809
+K=4 E0=300 physical scaled loss=22.42541215 local limit=22.21629809
+K=4 E0=3000 physical scaled loss=22.23472077 local limit=22.21629809
+K=8 E0=30 physical scaled loss=75.02490229 local limit=23.89095687
+K=8 E0=300 physical scaled loss=24.23199702 local limit=23.89095687
+K=8 E0=3000 physical scaled loss=23.91244196 local limit=23.89095687

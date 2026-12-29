@@ -1,17 +1,17 @@
 # How many independently operated solar strings?
 
-## A crossover problem for ideal split-spectrum photovoltaics
+## Base estimates for ideal split-spectrum photovoltaics
 
 Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST)  
-New question and supporting results for review
+Original estimates with a guide to the revised question
 
 Suppose a spectrum splitter sends each color interval to its own ideal photovoltaic junction. The cells are wired in series within strings, with a separate operating current for each string. How closely can the power approach the limit of independent conversion at every photon energy?
 
-We ask for the leading loss coefficient where the number of strings is just sufficient to attain the order of independently operated cells. The coefficient problem keeps the full Planck tails. A fixed numerical cutoff in the high-energy tail would change the asymptotics.
+Our [supplement](correction.pdf) establishes the leading crossover coefficient and asks for its finite-size correction. Both problems keep the full Planck tails. A fixed numerical cutoff at high energy would change the asymptotics.
 
 Our results for review include matching orders uniformly in both resource counts. If cells sharing a current may come from separate spectral bands, the string threshold is $\log_2\log N+O(1)$ for $N$ cells. If each string must occupy one consecutive part of the spectrum, it is $\tfrac32\log_2\log N+O(1)$. We also show a strict penalty in the coefficient at the crossover.
 
-These conclusions concern an ideal detailed-balance model. In particular they count operating currents, not the fabrication cost of spectral routing, matching contacts or power electronics.
+These conclusions concern an ideal detailed-balance model. They count operating currents and exclude costs of spectral routing, matching contacts and power electronics.
 
 \newpage
 
@@ -39,7 +39,7 @@ This is an upper bound even if the electrical constraints are completely removed
 
 \newpage
 
-# Resource counts and open question
+# Resource counts and leading order
 
 For positive integers $N,m$ choose $1\le n\le N$ and
 $$
@@ -55,13 +55,11 @@ $$
 $$
 The supremum includes the lower cutoff, all interval boundaries, voltages and wiring. Let $D_{\rm ord}$ denote the analogous gap with consecutive indices required in each string.
 
-**Question.** For each fixed real $\lambda>0$ put $N_m=\lceil\exp(\lambda\,2^m)\rceil$. Does the limit
+For fixed $\lambda>0$ put $N_m=\lceil\exp(\lambda\,2^m)\rceil$. Our original question concerned existence and evaluation of
 $$
- \mathcal C(\lambda)=\lim_{m\to\infty}N_m^2 D(N_m,m)
+ \mathcal C(\lambda)=\lim_{m\to\infty}N_m^2 D(N_m,m).
 $$
-exist, and if so determine it as a function of $\lambda$.
-
-The question is about unrestricted wiring. The ordered case is a comparison illustrating why separate spectral bands on the same string matter. A limiting optimization principle with proved convergence and no unknown discrete sequence in its definition would count.
+The [supplement](correction.pdf) proves a variational formula in Theorem 1 following the reviewer's suggestion. The revised question asks whether $2^m[N_m^2D(N_m,m)-\mathcal C(\lambda-m(\log2)2^{-m})]$ has a finite limit and, if so, for its value. It concerns unrestricted wiring.
 
 \newpage
 
@@ -299,7 +297,7 @@ For unrestricted wiring choose the high-energy sequence ($\alpha=2$, $b=2$) with
 
 Thus even two separated pieces per current suffice for the unordered upper bound. Together with page 11 this proves (1). For the threshold comparison note that the best choice of $h,l$ balances $h$ and $2l$ to within a fixed additive constant at $2(m+1)/3$; the upper feasibility and the converse follow by rounding and $h+l\le m+1$.
 
-In particular when $N=\lceil\exp(\lambda2^m)\rceil$ the logarithm of the extra factor in the ordered bound grows like $\lambda2^{m/3}$, whereas it tends to $2\lambda$ for the unordered bound. The remaining question concerns the factor multiplying this latter order.
+In particular when $N=\lceil\exp(\lambda2^m)\rceil$ the logarithm of the extra factor in the ordered bound grows like $\lambda2^{m/3}$, whereas it tends to $2\lambda$ for the unordered bound. The supplement determines the factor in this latter order.
 
 \newpage
 
@@ -442,4 +440,4 @@ For optical spectrum splitting see Maragliano, Chiesa and Stefancich, [point-foc
 
 Yedida and Padmanabhan, [current-matched tandem cells](https://arxiv.org/abs/2401.07210v3), include area subdivision and luminescent coupling. Strandberg, [radiative coupling in series-connected cells](https://arxiv.org/abs/2212.13920v1), gives a transfer description. We exclude these extra degrees of freedom and allow multiple separately operated series strings.
 
-No prior statement or resolution of the coefficient question on page 3 was found. Practical device efficiencies, finite optical bandwidth, electrical losses, photon recycling between cells and imperfect angular or spectral selection are outside the question. In particular (1) is not a bound for arbitrary architectures for solar conversion.
+Our original literature search found no prior statement or resolution of the coefficient question on page 3. See the supplement for the subsequent review and derivation. Practical device efficiencies, finite optical bandwidth, electrical losses, photon recycling between cells and imperfect angular or spectral selection are outside the question. In particular (1) is not a bound for arbitrary architectures for solar conversion.
